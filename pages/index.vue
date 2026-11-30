@@ -58,8 +58,8 @@ const stats = [
           <h1>Everything your pet needs, <span>all in one place</span></h1>
           <p>Premium food, toys and accessories alongside caring, professional veterinary services for dogs, cats, birds and small pets.</p>
           <div class="cta">
-            <NuxtLink to="/shop" class="btn btn-accent">Shop Now</NuxtLink>
-            <NuxtLink to="/appointment" class="btn btn-outline light">Book a Vet Visit</NuxtLink>
+            <NuxtLink id="hero-shop-now-btn" to="/shop" class="btn btn-accent">Shop Now</NuxtLink>
+            <NuxtLink id="hero-book-visit-btn" to="/appointment" class="btn btn-outline light">Book a Vet Visit</NuxtLink>
           </div>
         </div>
       </div>
@@ -79,7 +79,7 @@ const stats = [
           <h2>Who are we shopping for?</h2>
         </div>
         <div class="cats">
-          <NuxtLink v-for="c in categories" :key="c.name" to="/shop" class="cat">
+          <NuxtLink v-for="c in categories" :id="`home-category-${c.name.toLowerCase().replace(' ', '-')}`" :key="c.name" to="/shop" class="cat">
             <img :src="c.image" :alt="`${c.name} supplies`" width="300" height="300" loading="lazy">
             <span>{{ c.name }}</span>
           </NuxtLink>
@@ -101,10 +101,11 @@ const stats = [
               <h3>{{ s.title }}</h3>
               <p>{{ s.text }}</p>
               <strong>{{ s.price }}</strong>
+              <NuxtLink :id="`home-service-${s.slug}-link`" :to="`/services#service-${s.slug}`" class="more">Learn more →</NuxtLink>
             </div>
           </article>
         </div>
-        <div class="center"><NuxtLink to="/services" class="btn btn-primary">View All Services</NuxtLink></div>
+        <div class="center"><NuxtLink id="home-view-services-btn" to="/services" class="btn btn-primary">View All Services</NuxtLink></div>
       </div>
     </section>
 
@@ -117,7 +118,7 @@ const stats = [
         <div class="grid grid-4">
           <ProductCard v-for="p in featured" :key="p.id" :product="p" />
         </div>
-        <div class="center"><NuxtLink to="/shop" class="btn btn-outline">Browse the Shop</NuxtLink></div>
+        <div class="center"><NuxtLink id="home-browse-shop-btn" to="/shop" class="btn btn-outline">Browse the Shop</NuxtLink></div>
       </div>
     </section>
 
@@ -134,7 +135,7 @@ const stats = [
             <li>✅ Modern diagnostic equipment</li>
             <li>✅ Island-wide home delivery</li>
           </ul>
-          <NuxtLink to="/contact" class="btn btn-primary">Visit Us</NuxtLink>
+          <NuxtLink id="home-visit-us-btn" to="/contact" class="btn btn-primary">Visit Us</NuxtLink>
         </div>
       </div>
     </section>
@@ -173,7 +174,7 @@ const stats = [
           <h2>Is your pet due for a checkup?</h2>
           <p>Book online in under a minute. Same-day appointments available.</p>
         </div>
-        <NuxtLink to="/appointment" class="btn btn-accent">Book Appointment</NuxtLink>
+        <NuxtLink id="home-banner-book-btn" to="/appointment" class="btn btn-accent">Book Appointment</NuxtLink>
       </div>
     </section>
   </div>
@@ -206,7 +207,8 @@ const stats = [
 .service .body { padding: 20px; }
 .service h3 { margin-bottom: 6px; }
 .service p { color: var(--muted); font-size: .95rem; margin-bottom: 10px; }
-.service strong { color: var(--accent); }
+.service strong { color: var(--accent); display: block; margin-bottom: 8px; }
+.service .more { color: var(--primary); font-weight: 700; font-size: .95rem; }
 .center { text-align: center; margin-top: 40px; }
 
 .about { align-items: center; gap: 48px; }

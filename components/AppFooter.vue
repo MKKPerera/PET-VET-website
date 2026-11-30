@@ -7,16 +7,16 @@
       </div>
       <div>
         <h4>Quick Links</h4>
-        <NuxtLink to="/shop">Shop</NuxtLink>
-        <NuxtLink to="/services">Vet Services</NuxtLink>
-        <NuxtLink to="/appointment">Book Appointment</NuxtLink>
-        <NuxtLink to="/contact">Contact Us</NuxtLink>
+        <NuxtLink id="footer-shop-link" to="/shop">Shop</NuxtLink>
+        <NuxtLink id="footer-services-link" to="/services">Vet Services</NuxtLink>
+        <NuxtLink id="footer-appointment-link" to="/appointment">Book Appointment</NuxtLink>
+        <NuxtLink id="footer-contact-link" to="/contact">Contact Us</NuxtLink>
       </div>
       <div>
         <h4>Visit Us</h4>
         <p>123 Galle Road, Colombo 03</p>
-        <p>📞 +94 11 234 5678</p>
-        <p>✉️ hello@pawcare.lk</p>
+        <p>📞 <a id="footer-phone-link" href="tel:+94112345678">+94 11 234 5678</a></p>
+        <p>✉️ <a id="footer-email-link" href="mailto:hello@pawcare.lk">hello@pawcare.lk</a></p>
       </div>
       <div>
         <h4>Opening Hours</h4>
@@ -36,6 +36,7 @@
 .logo span { color: var(--accent); }
 h4 { color: #fff; margin-bottom: 14px; font-size: 1.1rem; }
 a { display: block; margin-bottom: 8px; }
+p a { display: inline; margin: 0; }
 a:hover { color: var(--accent); }
 p { margin-bottom: 6px; }
 .emergency { color: var(--accent); font-weight: 700; }

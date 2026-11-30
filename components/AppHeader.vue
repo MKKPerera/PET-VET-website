@@ -5,11 +5,11 @@ const route = useRoute()
 watch(() => route.path, () => { open.value = false })
 
 const links = [
-  { to: '/', label: 'Home' },
-  { to: '/shop', label: 'Shop' },
-  { to: '/services', label: 'Vet Services' },
-  { to: '/appointment', label: 'Appointment' },
-  { to: '/contact', label: 'Contact' }
+  { to: '/', label: 'Home', id: 'nav-home' },
+  { to: '/shop', label: 'Shop', id: 'nav-shop' },
+  { to: '/services', label: 'Vet Services', id: 'nav-services' },
+  { to: '/appointment', label: 'Appointment', id: 'nav-appointment' },
+  { to: '/contact', label: 'Contact', id: 'nav-contact' }
 ]
 </script>
 
@@ -17,25 +17,25 @@ const links = [
   <header class="header">
     <div class="topbar">
       <div class="container topbar-inner">
-        <span>📞 +94 11 234 5678 &nbsp;·&nbsp; 🚑 24/7 Emergency Vet</span>
+        <span>📞 <a id="header-phone-link" href="tel:+94112345678">+94 11 234 5678</a> &nbsp;·&nbsp; 🚑 24/7 Emergency Vet</span>
         <span class="hide-sm">Open Mon–Sat 8am–8pm · Sun 9am–2pm</span>
       </div>
     </div>
     <nav class="container nav">
-      <NuxtLink to="/" class="logo">🐾 Paw<span>Care</span></NuxtLink>
+      <NuxtLink id="header-logo" to="/" class="logo">🐾 Paw<span>Care</span></NuxtLink>
 
       <ul :class="['links', { open }]">
         <li v-for="l in links" :key="l.to">
-          <NuxtLink :to="l.to">{{ l.label }}</NuxtLink>
+          <NuxtLink :id="l.id" :to="l.to">{{ l.label }}</NuxtLink>
         </li>
       </ul>
 
       <div class="actions">
-        <NuxtLink to="/cart" class="cart" aria-label="Cart">
+        <NuxtLink id="header-cart-btn" to="/cart" class="cart" aria-label="Cart">
           🛒 <span v-if="count" class="badge">{{ count }}</span>
         </NuxtLink>
-        <NuxtLink to="/appointment" class="btn btn-accent btn-sm hide-sm">Book Visit</NuxtLink>
-        <button class="burger" aria-label="Menu" @click="open = !open">☰</button>
+        <NuxtLink id="header-book-visit-btn" to="/appointment" class="btn btn-accent btn-sm hide-sm">Book Visit</NuxtLink>
+        <button id="header-menu-toggle" class="burger" aria-label="Menu" @click="open = !open">☰</button>
       </div>
     </nav>
   </header>
@@ -45,6 +45,7 @@ const links = [
 .header { position: sticky; top: 0; z-index: 50; background: rgba(255, 250, 243, .95); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
 .topbar { background: var(--primary-dark); color: #fff; font-size: .85rem; }
 .topbar-inner { display: flex; justify-content: space-between; padding: 6px 0; gap: 12px; }
+.topbar a { font-weight: 700; }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 70px; }
 .logo { font: 700 1.6rem 'Fredoka', sans-serif; color: var(--primary); }
 .logo span { color: var(--accent); }

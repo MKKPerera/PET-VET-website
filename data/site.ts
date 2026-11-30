@@ -26,30 +26,38 @@ export const products: Product[] = [
 export const services = [
   {
     title: 'Veterinary Checkups',
+    slug: 'checkup',
     image: '/images/vet-checkup.jpg',
     price: 'From Rs. 2,500',
     text: 'Full wellness exams, diagnostics and treatment by our licensed veterinarians.',
+    details: 'Regular checkups catch problems early, when they are easier and cheaper to treat. We recommend a wellness exam once a year for adult pets and twice a year for seniors. Our vets check weight, heart, lungs, eyes, ears, skin, teeth and joints, and can run blood, urine and stool tests in our in-house lab.',
     points: ['Physical examination', 'Blood & lab tests', 'Dental assessment']
   },
   {
     title: 'Vaccinations',
+    slug: 'vaccination',
     image: '/images/vaccination.jpg',
     price: 'From Rs. 1,800',
     text: 'Core and lifestyle vaccines to keep puppies, kittens and adults protected.',
+    details: 'Puppies and kittens usually start vaccinations at 6–8 weeks, with boosters every 3–4 weeks until 16 weeks, then yearly boosters. We follow international guidelines for rabies, distemper, parvovirus, leptospirosis and feline vaccines, and give you a vaccination card to keep your pet\'s records up to date.',
     points: ['Puppy & kitten schedules', 'Rabies & DHPP', 'Vaccination records']
   },
   {
     title: 'Grooming & Spa',
+    slug: 'grooming',
     image: '/images/grooming.jpg',
     price: 'From Rs. 3,000',
     text: 'Bath, brush, haircut and nail trims in a calm, stress-free environment.',
+    details: 'Sri Lanka\'s heat and humidity make regular grooming important for skin and coat health. Our groomers bathe, dry, brush and trim using gentle, pet-safe products, clean ears, trim nails and check for ticks, fleas and skin problems, which are passed to our vets if needed.',
     points: ['Breed-specific cuts', 'Nail & ear care', 'Flea treatment bath']
   },
   {
     title: 'Pet Boarding',
+    slug: 'boarding',
     image: '/images/boarding.jpg',
     price: 'Rs. 3,500 / night',
     text: 'Safe, supervised stays with daily play time while you are away.',
+    details: 'Travelling for work or a holiday? Your pet stays in a clean, air-conditioned room with daily walks, play time and their usual food. Because we are also a vet clinic, a veterinarian is always nearby, and pets on medication receive it on schedule. Vaccinations must be up to date before boarding.',
     points: ['Air-conditioned rooms', 'Daily walks & play', 'Photo updates']
   }
 ]

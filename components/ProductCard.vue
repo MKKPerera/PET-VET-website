@@ -24,7 +24,7 @@ const addToCart = () => {
       <div class="stars">{{ '★'.repeat(product.rating) }}{{ '☆'.repeat(5 - product.rating) }}</div>
       <div class="row">
         <strong>{{ formatPrice(product.price) }}</strong>
-        <button class="btn btn-primary btn-sm" @click="addToCart">{{ added ? 'Added ✓' : 'Add to cart' }}</button>
+        <button :id="`add-to-cart-${product.id}`" class="btn btn-primary btn-sm" @click="addToCart">{{ added ? 'Added ✓' : 'Add to cart' }}</button>
       </div>
     </div>
   </article>

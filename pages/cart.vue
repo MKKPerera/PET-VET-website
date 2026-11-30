@@ -28,7 +28,7 @@ const checkout = () => {
       <div v-else-if="!items.length" class="empty">
         <img src="/images/pug.jpg" alt="Sad pug">
         <p>Your cart is empty.</p>
-        <NuxtLink to="/shop" class="btn btn-primary">Go Shopping</NuxtLink>
+        <NuxtLink id="cart-go-shopping-btn" to="/shop" class="btn btn-primary">Go Shopping</NuxtLink>
       </div>
 
       <div v-else class="layout">
@@ -40,12 +40,12 @@ const checkout = () => {
               <small>{{ formatPrice(i.price) }}</small>
             </div>
             <div class="qty">
-              <button @click="setQty(i.id, i.qty - 1)">−</button>
+              <button :id="`cart-qty-minus-${i.id}`" aria-label="Decrease quantity" @click="setQty(i.id, i.qty - 1)">−</button>
               <span>{{ i.qty }}</span>
-              <button @click="setQty(i.id, i.qty + 1)">+</button>
+              <button :id="`cart-qty-plus-${i.id}`" aria-label="Increase quantity" @click="setQty(i.id, i.qty + 1)">+</button>
             </div>
             <strong>{{ formatPrice(i.price * i.qty) }}</strong>
-            <button class="remove" aria-label="Remove" @click="remove(i.id)">✕</button>
+            <button :id="`cart-remove-${i.id}`" class="remove" aria-label="Remove" @click="remove(i.id)">✕</button>
           </div>
         </div>
         <aside class="card summary">
@@ -54,7 +54,7 @@ const checkout = () => {
           <p><span>Delivery</span><span>{{ delivery ? formatPrice(delivery) : 'Free' }}</span></p>
           <p class="total"><span>Total</span><span>{{ formatPrice(total + delivery) }}</span></p>
           <small>Free delivery on orders over Rs. 10,000</small>
-          <button class="btn btn-accent" @click="checkout">Checkout</button>
+          <button id="cart-checkout-btn" class="btn btn-accent" @click="checkout">Checkout</button>
         </aside>
       </div>
     </div>
