@@ -1,41 +1,14 @@
 <script setup lang="ts">
 import { products, services, categories, gallery, testimonials } from '~/data/site'
 
-const { siteUrl, siteName } = useRuntimeConfig().public
-
 usePageSeo({
-  title: 'Pet Shop & Veterinary Clinic in Colombo',
-  description: 'PawCare is a pet shop and vet clinic in Colombo offering pet food, toys and accessories, plus vet checkups, vaccinations, grooming and boarding. Book online today.',
+  title: 'Vet Clinic & Pet Shop in Colombo 3',
+  description: 'PawCare is a vet clinic and pet shop in Colombo 3 offering checkups, vaccinations, grooming, boarding and 24/7 emergency care, plus vet-approved pet food and supplies.',
   path: '/'
 })
 
 useHead({
-  link: [{ rel: 'preload', as: 'image', href: '/images/hero.jpg', fetchpriority: 'high' }],
-  script: [{
-    type: 'application/ld+json',
-    innerHTML: JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': ['PetStore', 'VeterinaryCare'],
-      name: siteName,
-      url: siteUrl,
-      logo: `${siteUrl}/favicon.svg`,
-      image: `${siteUrl}/images/hero.jpg`,
-      description: 'Pet shop and veterinary clinic offering pet supplies, checkups, vaccinations, grooming and boarding.',
-      telephone: '+94112345678',
-      email: 'hello@pawcare.lk',
-      priceRange: 'Rs. 950 – Rs. 6,500',
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: '123 Galle Road',
-        addressLocality: 'Colombo 03',
-        addressCountry: 'LK'
-      },
-      openingHoursSpecification: [
-        { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '08:00', closes: '20:00' },
-        { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Sunday', opens: '09:00', closes: '14:00' }
-      ]
-    })
-  }]
+  link: [{ rel: 'preload', as: 'image', href: '/images/hero.jpg', fetchpriority: 'high' }]
 })
 
 const galleryAlts = ['Golden retriever puppy running on grass', 'Black pug looking up', 'Kitten reaching up with its paw', 'Schnauzer licking its nose', 'Golden retriever being groomed', 'Black and white cat resting', 'Cavalier King Charles spaniel peeking', 'Close-up of a cat paw']
@@ -55,8 +28,8 @@ const stats = [
       <div class="container hero-inner">
         <div class="hero-text">
           <span class="pill">🐶 Pet Shop + 🩺 Vet Clinic</span>
-          <h1>Everything your pet needs, <span>all in one place</span></h1>
-          <p>Premium food, toys and accessories alongside caring, professional veterinary services for dogs, cats, birds and small pets.</p>
+          <h1>Vet Clinic & Pet Shop in <span>Colombo 3</span></h1>
+          <p>Everything your pet needs, all in one place: caring veterinary services and vet-approved food, toys and accessories for dogs, cats, birds and small pets.</p>
           <div class="cta">
             <NuxtLink id="hero-shop-now-btn" to="/shop" class="btn btn-accent">Shop Now</NuxtLink>
             <NuxtLink id="hero-book-visit-btn" to="/appointment" class="btn btn-outline light">Book a Vet Visit</NuxtLink>

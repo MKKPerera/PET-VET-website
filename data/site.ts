@@ -89,4 +89,20 @@ export const testimonials = [
 
 export const vets = ['Dr. Kasun Fernando – General Practice', 'Dr. Ishara Perera – Surgery', 'Dr. Malith Silva – Exotic Pets']
 
-export const formatPrice = (n: number) => `Rs. ${n.toLocaleString('en-LK')}`
+export const business = {
+  name: 'PawCare Pet & Vet',
+  legalName: 'PawCare Pet & Vet Clinic',
+  description: 'Vet clinic and pet shop in Colombo 3, Sri Lanka, offering veterinary checkups, vaccinations, grooming, pet boarding, 24/7 emergency care and vet-approved pet food and supplies.',
+  phone: '+94112345678',
+  email: 'hello@pawcare.lk',
+  streetAddress: '123 Galle Road',
+  locality: 'Colombo 3',
+  region: 'Western Province',
+  postalCode: '00300',
+  country: 'LK',
+  priceRange: 'Rs. 950 – Rs. 6,500',
+  areaServed: ['Colombo 3', 'Kollupitiya', 'Colombo', 'Western Province'],
+  sameAs: [] as string[]
+}
+
+export const formatPrice =(n: number) => `Rs. ${n.toLocaleString('en-LK')}`

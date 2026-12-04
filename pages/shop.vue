@@ -4,7 +4,8 @@ import { products } from '~/data/site'
 const { siteUrl } = useRuntimeConfig().public
 
 usePageSeo({
-  title: 'Pet Shop – Dog, Cat, Bird & Small Pet Supplies',
+  title: 'Pet Shop in Colombo 3 – Pet Food, Toys & Supplies',
+  breadcrumb: 'Pet Shop',
   description: 'Shop vet-approved pet food, toys, clothing and health products for dogs, cats, birds, rabbits and hamsters. Free delivery on orders over Rs. 10,000.',
   path: '/shop',
   image: '/images/dog-food.jpg'
@@ -76,8 +77,8 @@ const faqs = [
 <template>
   <div>
     <section class="page-hero" style="background-image: url('/images/plush-toy.jpg')">
-      <h1>Pet Shop – Food, Toys & Accessories</h1>
-      <p>Vet-approved food, toys, clothing and health products for every pet.</p>
+      <h1>Pet Shop in Colombo 3 – Food, Toys & Accessories</h1>
+      <p>Vet-approved food, toys, clothing and health products, chosen by our vet clinic team.</p>
     </section>
 
     <section class="section intro-wrap">

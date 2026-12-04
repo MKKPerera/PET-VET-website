@@ -2,8 +2,9 @@
 import { services, vets } from '~/data/site'
 
 usePageSeo({
-  title: 'Book a Vet Appointment Online',
-  description: 'Book a vet checkup, vaccination, grooming or boarding appointment online at PawCare, Colombo. Same-day appointments and 24/7 emergency care available.',
+  title: 'Book a Vet Clinic Appointment in Colombo 3',
+  description: 'Book a vet checkup, vaccination, grooming or boarding appointment online at PawCare vet clinic, Colombo 3. Same-day appointments and 24/7 emergency care available.',
+  breadcrumb: 'Book Appointment',
   path: '/appointment',
   image: '/images/vaccination.jpg'
 })
@@ -62,7 +63,7 @@ const faqs = [
 <template>
   <div>
     <section class="page-hero" style="background-image: url('/images/vaccination.jpg')">
-      <h1>Book a Vet Appointment Online</h1>
+      <h1>Book a Vet Clinic Appointment in Colombo 3</h1>
       <p>Choose a service, pick a time and we'll take care of the rest.</p>
     </section>
 

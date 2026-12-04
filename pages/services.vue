@@ -1,11 +1,12 @@
 <script setup lang="ts">
 import { services, vets } from '~/data/site'
 
-const { siteUrl, siteName } = useRuntimeConfig().public
+const { siteUrl } = useRuntimeConfig().public
 
 usePageSeo({
-  title: 'Veterinary Services – Checkups, Vaccinations & Grooming',
-  description: 'Professional vet services in Colombo: wellness checkups, puppy and kitten vaccinations, grooming and pet boarding. Experienced vets and 24/7 emergency care.',
+  title: 'Vet Clinic in Colombo 3 – Checkups & Vaccinations',
+  description: 'Vet clinic in Colombo 3 offering wellness checkups, puppy and kitten vaccinations, grooming and pet boarding. Experienced vets and 24/7 emergency care.',
+  breadcrumb: 'Vet Services',
   path: '/services',
   image: '/images/vet-checkup.jpg'
 })
@@ -20,8 +21,10 @@ useHead({
         name: s.title,
         description: s.details,
         image: `${siteUrl}${s.image}`,
-        areaServed: 'Colombo, Sri Lanka',
-        provider: { '@type': 'VeterinaryCare', name: siteName, url: siteUrl }
+        '@id': `${siteUrl}/services#service-${s.slug}`,
+        serviceType: s.title,
+        areaServed: { '@type': 'Place', name: 'Colombo 3, Sri Lanka' },
+        provider: { '@id': `${siteUrl}/#business` }
       }))
     })
   }]
@@ -56,7 +59,7 @@ const faqs = [
 <template>
   <div>
     <section class="page-hero" style="background-image: url('/images/vet-checkup.jpg')">
-      <h1>Veterinary Services in Colombo</h1>
+      <h1>Vet Clinic in Colombo 3 – Veterinary Services</h1>
       <p>Compassionate, modern care for dogs, cats, birds and exotic pets.</p>
     </section>
 

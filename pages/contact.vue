@@ -1,7 +1,8 @@
 <script setup lang="ts">
 usePageSeo({
-  title: 'Contact Us – Location, Phone & Opening Hours',
-  description: 'Visit PawCare Pet & Vet at 123 Galle Road, Colombo 03. Call +94 11 234 5678 or send us a message. Open Monday to Saturday 8am–8pm, Sunday 9am–2pm.',
+  title: 'Contact Our Vet Clinic in Colombo 3',
+  description: 'Visit PawCare vet clinic and pet shop at 123 Galle Road, Colombo 3. Call +94 11 234 5678 or send us a message. Open Monday to Saturday 8am–8pm, Sunday 9am–2pm.',
+  breadcrumb: 'Contact',
   path: '/contact',
   image: '/images/retriever.jpg'
 })
@@ -30,7 +31,7 @@ const faqs = [
 <template>
   <div>
     <section class="page-hero" style="background-image: url('/images/retriever.jpg')">
-      <h1>Contact PawCare Pet & Vet</h1>
+      <h1>Contact Our Vet Clinic & Pet Shop in Colombo 3</h1>
       <p>Questions about products or your pet's health? We'd love to hear from you.</p>
     </section>
 
